@@ -21,3 +21,7 @@ orca plugin test .
 orca plugin check .
 npx tsc -p .
 ```
+
+## License
+
+MIT
