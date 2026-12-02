@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 2,
+  "id": "sleeping-worktrees",
+  "name": "Sleeping Worktrees",
+  "version": "0.1.0",
+  "description": "A sidebar tab listing only sleeping worktrees; click one to wake it.",
+  "engines": { "orca": ">=1.4.248" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      { "id": "sleeping-worktrees", "title": "Sleeping", "icon": "pause", "entry": "src/panel.tsx", "ui": "components" }
+    ],
+    "events": [{ "on": "workspace.changed" }, { "on": "workspace.created" }, { "on": "workspace.removed" }]
+  },
+  "capabilities": [{ "kind": "workspace:read" }, { "kind": "workspace:write" }]
+}
